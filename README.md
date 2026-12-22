@@ -7,6 +7,7 @@ Built on [Kokuban's kernel](https://github.com/YuzakiKokuban/android_kernel_xiao
 
 - External Wi-Fi: Realtek RTL8812AU, RTL8812BU, RTL8814AU and RTL8188EUS; monitor mode and packet injection.
 - Extra drivers: USB Ethernet, USB serial, CAN and DVB / SDR.
+- Containers: **Droidspaces** support (PID/IPC namespaces, POSIX message queues, devtmpfs, Macvlan and IPv6 NAT).
 - **Picters Modules Manager:** Stock / Inject switching, adapter controls and CPU / GPU profiles.
 
 ## Downloads
