@@ -432,5 +432,6 @@ source "fs/unicode/Kconfig"
 config IO_WQ
 	bool
 
+source "fs/nomount/Kconfig"
 source "fs/hybridmount/Kconfig"
 endmenu
